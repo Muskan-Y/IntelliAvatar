@@ -1,24 +1,56 @@
-# IntelliAvatar Studio
+# IntelliAvatar
 
-This repository contains the IntelliAvatar web application — an AI avatar video generation studio built with React, Vite, and Tailwind CSS.
+IntelliAvatar is a React and TypeScript web application for creating and managing AI avatar video projects. It uses Vite for development and builds, Tailwind CSS for styling, and shadcn/ui components with Radix UI primitives.
 
-## Quick start
+## Prerequisites
 
-```sh
-git clone <GIT_URL>
-cd <PROJECT_NAME>
+- Node.js 18 or newer
+- npm
+
+## Getting Started
+
+```bash
 npm install
 npm run dev
 ```
 
-## Technologies
+The development server is available at `http://localhost:8080`.
 
-- Vite
+## Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Create a production build in `dist` |
+| `npm run build:dev` | Create a development-mode build |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Environment Variables
+
+Create a `.env.local` file for local configuration. Use the `VITE_` prefix for variables that should be available in the browser.
+
+```bash
+VITE_API_URL=https://api.example.com
+```
+
+Do not commit secrets or credentials to the repository.
+
+## Project Stack
+
+- React 18
 - TypeScript
-- React
-- shadcn-ui
+- Vite
 - Tailwind CSS
+- shadcn/ui
+- Radix UI
+- React Router
+- TanStack Query
+- Framer Motion
 
-## Deployment
+## Production Build
 
-Build with `npm run build` and deploy using your preferred static hosting provider.
+```bash
+npm run build
+npm run preview
+```
